@@ -519,4 +519,42 @@ a {
   color: var(--color-blanco);
 }
 
+/* ============================================================
+   RESPONSIVE — MEDIA QUERIES
+   ============================================================ */
 
+/* Tablet: apilamos sidebar debajo */
+@media (max-width: 900px) {
+  .content-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .card-img {
+    height: 280px;
+  }
+}
+
+/* Móvil */
+@media (max-width: 600px) {
+  .articles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-list {
+    gap: 0.9rem;
+  }
+
+  .article-title-main {
+    font-size: 1.2rem;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
